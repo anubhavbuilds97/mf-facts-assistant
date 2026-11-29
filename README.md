@@ -6,7 +6,7 @@ A facts-only FAQ assistant for mutual fund scheme details, built for the
 AMC, SEBI, AMFI or registrar page. It gives no investment advice and
 computes no returns.
 
-**Live prototype:** _(paste your published artifact link here)_
+**Live prototype:** _https://anubhavbuilds97.github.io/mf-facts-assistant/_
 
 ---
 
